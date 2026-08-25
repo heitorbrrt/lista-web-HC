@@ -1,0 +1,26 @@
+<!--Faça um programa que leia três números, e informe se a soma deles é divisível por 5 ou não. -->
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<title>Questão 18</title>
+</head>
+<body>
+	<script>
+        let num1, num2, num3, soma;
+
+        num1 = parseFloat(prompt("Digite o primeiro número:"));
+        num2 = parseFloat(prompt("Digite o segundo número:"));
+        num3 = parseFloat(prompt("Digite o terceiro número:"));
+
+        soma = num1 + num2 + num3;
+
+        if (soma % 5 === 0) {
+            alert("A soma dos números é: " + soma + ", é divisível por 5.");
+        } else {
+            alert("A soma dos números é: " + soma + ", não é divisível por 5.");
+        }
+
+	</script>
+</body>
+</html>

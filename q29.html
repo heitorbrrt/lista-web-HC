@@ -1,0 +1,26 @@
+<!-- Escreva um programa que calcule e exiba o valor da potência de um número informado pelo usuário elevado a um expoente
+  também informado pelo usuário, utilizando laços de repetição.. -->
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<title>Questão 1</title>
+</head>
+<body>
+	<script>
+        let base, expoente, resultado, i;
+        
+        base = parseFloat(prompt("Digite a base:"));
+        expoente = parseInt(prompt("Digite o expoente:"));
+        resultado = 1;
+        i = 0;
+        
+        while (i < expoente) {
+            resultado *= base;
+            i++;
+        }
+        
+        alert(base + " elevado a " + expoente + " é: " + resultado);
+	</script>
+</body>
+</html>

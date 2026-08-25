@@ -1,0 +1,29 @@
+<!-- Faça um programa que leia as notas de duas provas e informe se o aluno foi aprovado 
+ (nota maior ou igual a 6) ou reprovado (nota menor que 6) em cada uma das provas.-->
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<title>Questão 16</title>
+</head>
+<body>
+	<script>
+        let nota1, nota2;
+        nota1 = parseFloat(prompt("Digite a nota da primeira prova:"));
+        nota2 = parseFloat(prompt("Digite a nota da segunda prova:"));
+
+        if (nota1 >= 6) {
+            alert("O aluno foi aprovado na primeira prova.");
+        } else {
+            alert("O aluno foi reprovado na primeira prova.");
+        }
+
+        if (nota2 >= 6) {
+            alert("O aluno foi aprovado na segunda prova.");
+        } else {
+            alert("O aluno foi reprovado na segunda prova.");
+        }
+        
+	</script>
+</body>
+</html>

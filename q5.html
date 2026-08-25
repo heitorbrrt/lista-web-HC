@@ -1,0 +1,18 @@
+<!--Escreva um programa que calcule o IMC de um indivíduo, utilizando a fórmula IMC = peso / altura²  -->
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<title>Questão 5</title>
+</head>
+<body>
+	<script>
+        let peso, altura, imc;
+
+        peso = parseFloat(prompt("Digite o peso (em kg):"));
+        altura = parseFloat(prompt("Digite a altura (em metros):"));
+        imc = peso / (altura ** 2);
+        alert("O IMC de uma pessoa com" + peso + " kg e " + altura + " m é: " + imc);
+	</script>
+</body>
+</html>

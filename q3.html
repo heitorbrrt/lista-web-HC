@@ -1,0 +1,23 @@
+<!--- Crie um programa que calcule e exiba a média aritmética de três notas informadas pelo usuário.-->
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<title>Questão 3</title>
+</head>
+<body>
+	<script>
+        let num1, num2, num3, nome;
+        
+        nome = prompt("Digite o nome do aluno:");
+    
+        num1 = parseFloat(prompt("Digite a primeira nota:"));
+        num2 = parseFloat(prompt("Digite a segunda nota:"));
+        num3 = parseFloat(prompt("Digite a terceira nota:"));
+
+        let media = (num1 + num2 + num3) / 3;
+
+        alert("A média aritmética do aluno " + nome + " é: " + media);
+	</script>
+</body>
+</html>

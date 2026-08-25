@@ -1,0 +1,35 @@
+<!--Escreva um programa que solicite ao usuário um número N e diga se o mesmo é primo ou não.-->
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<title>Questão 1</title>
+</head>
+<body>
+	<script>
+        let n, i, isPrimo;
+        
+        n = parseInt(prompt("Digite um número N:"));
+        isPrimo = true;
+        
+        if (n <= 1) {
+            isPrimo = false;
+        } else {
+            i = 2;
+            while (i <= Math.sqrt(n)) {
+                if (n % i === 0) {
+                    isPrimo = false;
+                    break;
+                }
+                i++;
+            }
+        }
+        
+        if (isPrimo) {
+            alert(n + " é um número primo.");
+        } else {
+            alert(n + " não é um número primo.");
+        }
+	</script>
+</body>
+</html>
